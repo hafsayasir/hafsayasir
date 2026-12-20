@@ -11,25 +11,12 @@ I'm passionate about Machine Learning, Artificial Intelligence, and building sol
 - Interested in Deep Learning, Computer Vision, and Generative AI.
 - Believe in continuous learning and learning by building.
 
-### 💻 Tech Stack
-
-**Languages:** Python
-
-**Libraries:** NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn
-
-**Machine Learning:** XGBoost, Classification, Feature Engineering
-
-**Tools:** Git, GitHub, Jupyter Notebook, VS Code
 
 ### 🚀 Featured Project
 
 **Credit Risk Monitoring using SHAP**
 
 Exploring machine learning-based credit risk prediction and model explainability using SHAP.
-
-### 🌱 Currently Exploring
-
-Machine Learning | Deep Learning | Computer Vision | Generative AI
 
 ### 🤝 Let's Connect
 
